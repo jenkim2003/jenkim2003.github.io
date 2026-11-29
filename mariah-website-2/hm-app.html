@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H&amp;M App Case Study | Mariah Jenkins</title>
+<meta name="description" content="Case study: a Digital Twin dressing room for the H&M shopping app, designed in Figma by Mariah Jenkins for MKTG 4051.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="index.html"><span>MJ</span>Mariah Jenkins</a>
+  <nav aria-label="Main"><ul>
+    <li><a class="link" href="index.html">Home</a></li>
+    <li><a class="link" href="work.html" aria-current="page">Work</a></li>
+    <li><a class="link" href="resume.html">Resume</a></li>
+    <li><a class="link" href="#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
+
+<main>
+<section class="band hero"><div class="wrap">
+  <div>
+    <span class="kicker"><a href="work.html">Work</a> / Case study, MKTG 4051</span>
+    <h1>Try it on before you buy it.</h1>
+    <p class="lede">A redesign of the H&amp;M shopping app around a Digital Twin: an avatar built from your skin tone, hair and measurements that you dress in real H&amp;M pieces and save as looks.</p>
+    <dl class="meta" style="margin-top:24px"><dt>Course</dt><dd>MKTG 4051: Digital Experience for Fashion</dd><dt>Team</dt><dd>Mariah, Hannah and Maria (team of 3)</dd><dt>My role</dt><dd>Designed and built the full Figma app prototype; contributed to the research and competitive analysis</dd><dt>Tool</dt><dd>Figma</dd><dt>Methods</dt><dd>Survey, empathy map, competitive analysis, sketching, eye tracking</dd></dl>
+    <div class="btns">
+      <a class="btn primary" href="https://www.figma.com/proto/YvBSqZo0oH9UvZtKiEb4Nc/MKTG-4051-Final-Project?page-id=260%3A6723&amp;node-id=264-6203&amp;p=f&amp;viewport=161%2C105%2C0.09&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=264%3A6203" target="_blank" rel="noopener">Open the Figma prototype</a>
+    </div>
+  </div>
+  <div class="phones" style="align-self:center">
+    <button data-src="img/hm-twin.jpg" aria-label="Enlarge: Create your Digital Twin"><img src="img/hm-twin.jpg" alt="Create your Digital Twin screen"></button>
+    <button data-src="img/hm-dressing-2.jpg" aria-label="Enlarge: Dressing room with saved look"><img src="img/hm-dressing-2.jpg" alt="Dressing room screen with a blazer on the avatar"></button>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap about">
+  <div><span class="kicker">The problem</span><h2>Online, you can't see it on you.</h2></div>
+  <div>
+    <p class="note">H&amp;M shoppers want to explore new styles with confidence, but current apps don't show how those styles look on them, leaving them to guess.</p>
+    <p>Our concept brings the fitting room into the app: build an avatar that looks like you once, then try any item on it, mix pieces into a full look and buy it right in the app.</p>
+    <p>We kept H&amp;M's own visual language (black buttons, clean product grids, the red accent dot) so the new feature feels like part of the app people already know.</p>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--blush)"><div class="wrap">
+  <span class="kicker">Research</span>
+  <h2>What shoppers told us</h2>
+  <p class="lede">We surveyed 43 people (65% women, 35% men; 77% ages 25 to 44) about how they shop for clothes.</p>
+  <div class="stats">
+    <div><b>90%</b><span>say fit is important</span></div>
+    <div><b>1 in 3</b><span>get a poor fit when shopping online</span></div>
+    <div><b>60%</b><span>prefer shopping online</span></div>
+    <div><b>40%</b><span>didn't experiment with their style in the last month</span></div>
+  </div>
+  <p style="margin-top:20px">Price and fit mattered most to respondents, and trends mattered least.</p>
+  <div class="about" style="margin-top:clamp(32px,5vw,56px)">
+    <div>
+      <h3>User pain points</h3>
+      <ul class="plain">
+        <li>Platforms show a style, not how it looks on you</li>
+        <li>Guessing at fit means returns and low confidence</li>
+        <li>In-store try-ons feel rushed, so people don't experiment</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Empathy map: Sarah</h3>
+      <div class="empathy">
+        <div><b>Says</b>"Stay on budget"</div>
+        <div><b>Thinks</b>"Will this fit?"</div>
+        <div><b>Does</b>Leaves stores fast</div>
+        <div><b>Feels</b>Unsure of herself</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <span class="kicker">Competitive analysis</span>
+  <h2>No one else does all five</h2>
+  <p class="lede">Retail apps let you shop but not try things on. The Sims 4 lets you try things on but not shop. The H&amp;M Digital Twin combines both.</p>
+  <div class="scroll">
+    <table class="comp">
+      <thead><tr><th></th><th class="us">H&amp;M Twin</th><th>Zara</th><th>Uniqlo</th><th>Gap</th><th>Sims 4</th><th>Ulta</th><th>Amazon</th></tr></thead>
+      <tbody>
+        <tr><th>Virtual try-on</th><td class="us">✓</td><td></td><td></td><td></td><td>✓</td><td></td><td></td></tr>
+        <tr><th>Shop in app</th><td class="us">✓</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td></tr>
+        <tr><th>Easy navigation</th><td class="us">✓</td><td></td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td></tr>
+        <tr><th>Personalized picks</th><td class="us">✓</td><td></td><td></td><td></td><td></td><td>✓</td><td>✓</td></tr>
+        <tr><th>Fashion focused</th><td class="us">✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td></td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <span class="kicker">Design process</span>
+  <h2>From paper sketches to high fidelity</h2>
+  <div class="laws" style="margin:8px 0 28px">
+    <div><h3>Exploration</h3><p>Personalization helps users find their own style.</p></div>
+    <div><h3>Seamless navigation</h3><p>Familiar layouts make the app easy to pick up.</p></div>
+    <div><h3>User-centered functionality</h3><p>Try it on your avatar, then buy in the app.</p></div>
+  </div>
+  <figure class="fig-img"><img src="img/hm-process.jpg" alt="Hand-drawn sketches, low-fidelity wireframes and the first avatar screen"><figcaption>We started with hand-drawn sketches, moved to low-fidelity wireframes in Figma, then built the high-fidelity screens.</figcaption></figure>
+  <div class="about" style="margin-top:clamp(32px,5vw,56px);align-items:center">
+    <div>
+      <h3>Testing with eye tracking</h3>
+      <p>To see where people actually looked, we ran eye-tracking tests on the prototype and reviewed four views:</p>
+      <ol class="plain">
+        <li>Gaze points on the catalog</li>
+        <li>The gaze path when building a first look</li>
+        <li>A heatmap of the catalog</li>
+        <li>A heatmap of the hair options</li>
+      </ol>
+    </div>
+    <figure class="fig-img" style="margin:0"><img src="img/hm-eyetracking.jpg" alt="Eye-tracking gaze points and heatmaps on four prototype screens"></figure>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap steps">
+  <div class="step">
+    <div>
+      <span class="num">1</span>
+      <h2>Welcome and accounts</h2>
+      <p>Two clear paths on the first screen: log in or sign up, or continue as a guest. The sign-up form asks for only three fields, explains the password rule up front and keeps marketing emails opt-in.</p>
+    </div>
+    <div class="phones">
+      <button data-src="img/hm-welcome.jpg" aria-label="Enlarge: Welcome screen"><img src="img/hm-welcome.jpg" alt="Welcome screen with log in and guest buttons"></button>
+      <button data-src="img/hm-login.jpg" aria-label="Enlarge: Log in screen"><img src="img/hm-login.jpg" alt="Log in screen"></button>
+      <button data-src="img/hm-signup.jpg" aria-label="Enlarge: Sign up screen"><img src="img/hm-signup.jpg" alt="Sign up screen"></button>
+    </div>
+  </div>
+
+  <div class="step">
+    <div>
+      <span class="num">2</span>
+      <h2>Shop</h2>
+      <p>A familiar shopping home: search, Women, Men, Kids and Baby tabs, a member offer, and "Fresh for you" picks next to Style Matches that show how pieces look together. The bottom bar keeps Home, Shop, Favorites and My H&amp;M one tap away.</p>
+    </div>
+    <div class="phones">
+      <button data-src="img/hm-shop-women.jpg" aria-label="Enlarge: Shop, Women"><img src="img/hm-shop-women.jpg" alt="Shop screen, Women tab"></button>
+      <button data-src="img/hm-shop-men.jpg" aria-label="Enlarge: Shop, Men"><img src="img/hm-shop-men.jpg" alt="Shop screen, Men tab"></button>
+    </div>
+  </div>
+
+  <div class="step">
+    <div>
+      <span class="num">3</span>
+      <h2>Create your Digital Twin</h2>
+      <p>Choose a body, one of five skin tones and a hair style (waves, twists, locs, bob and more), then set height and measurements with simple plus and minus steppers. A "Styling preview, fit may vary" label is honest about what the avatar can and can't promise.</p>
+    </div>
+    <div class="phones">
+      <button data-src="img/hm-twin.jpg" aria-label="Enlarge: Digital Twin, female"><img src="img/hm-twin.jpg" alt="Digital Twin setup with skin tone and hair options"></button>
+      <button data-src="img/hm-body.jpg" aria-label="Enlarge: Digital Twin body measurements"><img src="img/hm-body.jpg" alt="Body tab with measurements and sizes"></button>
+    </div>
+  </div>
+
+  <div class="step">
+    <div>
+      <span class="num">4</span>
+      <h2>The dressing room</h2>
+      <p>Browse the catalogue by category (Tops, Bottoms, Outerwear, Beauty, Saved), tap a piece and it appears on your avatar with a "Wearing" badge. "Current look" counts what you have on, out-of-stock items are flagged in red, and Discard and Save look sit side by side at the bottom.</p>
+    </div>
+    <div class="phones">
+      <button data-src="img/hm-dressing.jpg" aria-label="Enlarge: Dressing room catalogue"><img src="img/hm-dressing.jpg" alt="Dressing room catalogue with blazer on avatar"></button>
+      <button data-src="img/hm-tops.jpg" aria-label="Enlarge: Tops category"><img src="img/hm-tops.jpg" alt="Tops category grid"></button>
+      <button data-src="img/hm-dressing-2.jpg" aria-label="Enlarge: Another Digital Twin wearing a blazer"><img src="img/hm-dressing-2.jpg" alt="Another Digital Twin wearing a blazer"></button>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--blush)"><div class="wrap">
+  <span class="kicker">Design decisions</span>
+  <h2>UX laws behind the screens</h2>
+  <div class="laws">
+    <div><h3>Jakob's Law</h3><p>The bottom tab bar, search at the top and heart-to-save icons match what shoppers already know from other apps, so there's nothing new to learn.</p></div>
+    <div><h3>Hick's Law</h3><p>The catalogue offers six categories, not dozens, and the Digital Twin asks for a few choices at a time to keep decisions quick.</p></div>
+    <div><h3>Fitts's Law</h3><p>Main actions like Log in, Save avatar and Save look are full-width or half-width buttons at the bottom of the screen, easy to reach with a thumb.</p></div>
+    <div><h3>Von Restorff effect</h3><p>Red is saved for what should stand out: the active tab, sale prices and out-of-stock labels.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="poster"><div class="wrap">
+  <span class="kicker">Final poster</span>
+  <h2>The project poster</h2>
+  <p class="lede">Our poster pulls the whole project onto one page, from research to the finished screens. Tap it to open the full size.</p>
+  <a class="poster-link" href="img/hm-poster.jpg" target="_blank" rel="noopener"><img src="img/hm-poster.jpg" alt="H&amp;M Digital Twin project poster by Mariah, Hannah and Maria"></a>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="btns" style="margin-top:0">
+    <a class="btn primary" href="https://www.figma.com/proto/YvBSqZo0oH9UvZtKiEb4Nc/MKTG-4051-Final-Project?page-id=260%3A6723&amp;node-id=264-6203&amp;p=f&amp;viewport=161%2C105%2C0.09&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=264%3A6203" target="_blank" rel="noopener">Click through the prototype</a>
+    <a class="btn" href="work.html">Back to all work</a>
+  </div>
+  <p style="margin-top:20px;font-size:14px;color:var(--soft)">Student concept project for MKTG 4051 at the University of Cincinnati. Not affiliated with or endorsed by H&amp;M.</p>
+</div></section>
+</main>
+
+<dialog id="zoom"><button type="button" aria-label="Close">×</button><img alt=""></dialog>
+
+<footer class="band" id="contact"><div class="wrap">
+  <div>
+    <h2>Let's work together.</h2>
+    <p style="margin-top:12px">Email me at <strong>jenkim3@mail.uc.edu</strong></p>
+  </div>
+  <div class="links">
+    <a href="mailto:jenkim3@mail.uc.edu">Email</a>
+    <a href="https://www.linkedin.com/in/mariah-jenkins-563bb3264" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/jenkim2003" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div>
+<div class="wrap"><small>© 2026 Mariah Jenkins. Class projects shown are student work and not affiliated with the brands featured.</small></div>
+</footer>
+<script>
+{
+  const d=document.getElementById('zoom'),im=d.querySelector('img');
+  document.querySelectorAll('.phones button').forEach(b=>b.addEventListener('click',()=>{
+    im.src=b.dataset.src;im.alt=b.querySelector('img').alt;
+    if(d.showModal)d.showModal();
+  }));
+  d.querySelector('button').addEventListener('click',()=>d.close());
+  d.addEventListener('click',e=>{if(e.target===d)d.close()});
+}
+</script>
+</body>
+</html>
