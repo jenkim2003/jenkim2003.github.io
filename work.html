@@ -36,10 +36,31 @@
     </a>
     <a class="look" href="hm-app.html#poster">
       <div class="ph"><img src="img/hm-poster.jpg" alt="H&amp;M Digital Twin project poster" style="object-position:center"></div>
-      <div class="body"><span class="kicker" style="margin:0">MKTG 4051: Digital Experience for Fashion</span><h3>H&amp;M Digital Twin poster</h3><p>Our team's poster covering research, a 43-person survey, competitive analysis, eye tracking and the final screens.</p>
+      <div class="body"><span class="kicker" style="margin:0">MKTG 4051: Digital Experience for Fashion</span><h3>H&amp;M Digital Twin poster</h3><p>Our team's poster and 40-page design proposal covering personas, a 43-person survey, competitive analysis, eye tracking and the final screens.</p>
       <ul class="chips"><li>Research</li><li>Visual design</li><li>Team of 3</li></ul></div>
     </a>
+    <a class="look" href="#smarter-stock">
+      <div class="ph"><img src="img/ss-buyer.jpg" alt="Smarter Stock Buyer Review dashboard in Power BI"></div>
+      <div class="body"><span class="kicker" style="margin:0">IS4030: Business Intelligence</span><h3>Smarter Stock</h3><p>A retail demand forecasting system that tells buyers which products to review before the next order. I was the team's BI Data Architect.</p>
+      <ul class="chips"><li>Data modeling</li><li>PostgreSQL</li><li>Power BI</li><li>Team of 5</li></ul></div>
+    </a>
   </div>
+
+  <article class="proj" id="smarter-stock">
+    <div>
+      <span class="kicker">IS4030: Business Intelligence, team of 5</span>
+      <h2>Smarter Stock: which products should a buyer review next?</h2>
+      <dl class="meta"><dt>Team</dt><dd>Data Dynasty: Ayden O’Connell, Cooper Tidball, Connor Loebker, Michael Scali, Mariah Jenkins</dd><dt>My role</dt><dd>BI Data Architect: wrote the dimensional model and Future Developments sections of our final report, and worked on the Power BI dashboard</dd><dt>Tools</dt><dd>Python, PostgreSQL, SQL, random forest forecasting, Power BI</dd><dt>Date</dt><dd>November 2026</dd></dl>
+      <p>Buyers at an online gift and homewares retailer only have time to check a handful of products before each purchase order. Our team followed two years of invoice data all the way to a weekly review list in Power BI, so buyers know where to look first. We cleaned more than 1 million invoice rows, forecast weekly demand for the 2,102 products with enough sales history, and narrowed a catalog of 4,739 products to a shortlist of 347.</p>
+      <p><strong>My part: the data model.</strong> I explained how our PostgreSQL warehouse is organized as a star schema: one central sales table, where each row is a single product sold to a single customer on a single order, connected to five dimension tables for product, customer, country, week and month. I also covered the eight extension tables for cancellations, weekly and monthly totals, forecasts, market benchmarks and an audit log. Because all 14 tables share the same dimensions, one filter in Power BI updates sales, forecasts and benchmarks at once.</p>
+      <p><strong>Looking ahead.</strong> I also wrote our Future Developments section. Today the system tells buyers <em>which</em> products to review. The next step is telling them <em>how much</em> to order, which means adding stock levels, supplier lead times and costs, then carefully testing AI tools like Power BI Copilot once the forecast has proven itself.</p>
+    </div>
+    <div class="media">
+      <img class="wide" src="img/ss-model.jpg" alt="Smarter Stock final dimensional model: 14 tables and 19 relationships" style="object-fit:contain;background:#fff">
+      <img class="wide" src="img/ss-buyer.jpg" alt="Buyer Review dashboard showing 347 products to review" style="object-fit:contain;background:#fff">
+      <img class="wide" src="img/ss-sales.jpg" alt="Sales Overview dashboard" style="object-fit:contain;background:#fff;grid-column:span 3">
+    </div>
+  </article>
 
   <article class="proj" id="noz">
     <div>
